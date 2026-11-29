@@ -129,6 +129,9 @@
   <ItemGroup>
     <ClInclude Include="class.h" />
   </ItemGroup>
+  <ItemGroup>
+    <Image Include="Image.png" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
